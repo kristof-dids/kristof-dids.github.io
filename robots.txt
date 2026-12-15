@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+Disallow: /brainwolves-voorstel/
 Sitemap: https://dids.be/sitemap.xml
